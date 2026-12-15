@@ -8,6 +8,7 @@ dependencies {
 // Android Resolver Dependencies Start
     implementation 'com.google.android.gms:play-services-ads-identifier:18.0.1' // Assets/Playio/Editor/Dependencies.xml:5
     implementation 'com.google.code.gson:gson:2.10.1' // Assets/Playio/Editor/Dependencies.xml:7
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.24' // Assets/Playio/Editor/Dependencies.xml:9
 // Android Resolver Dependencies End
 **DEPS**}
 

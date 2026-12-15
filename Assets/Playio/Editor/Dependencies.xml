@@ -5,5 +5,7 @@
         </androidPackage>
         <androidPackage spec="com.google.code.gson:gson:2.10.1">
         </androidPackage>
+        <androidPackage spec="org.jetbrains.kotlin:kotlin-stdlib:1.9.24">
+        </androidPackage>
     </androidPackages>
 </dependencies>
